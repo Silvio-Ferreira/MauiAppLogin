@@ -11,7 +11,11 @@ namespace MauiAppLogin
 
         protected override Window CreateWindow(IActivationState? activationState)
         {
-            return new Window(new AppShell());
+            var window = new Window(new AppShell());
+            window.Height = 600;
+            window.Width = 400;
+            return window;
+
         }
-    }
-}
+    } //Fecha a classe App
+} //Fecha o namespace MauiAppLogin
